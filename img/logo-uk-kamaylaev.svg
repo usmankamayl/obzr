@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-label="u-kamaylaev">
+  <defs>
+    <linearGradient id="ukGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8AAE4A"/>
+      <stop offset="100%" stop-color="#3F5A1E"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A5C763"/>
+      <stop offset="100%" stop-color="#8AAE4A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Круг-подложка -->
+  <circle cx="80" cy="80" r="68" fill="#14180F" stroke="#8AAE4A" stroke-width="3"/>
+
+  <!-- Буквы UK -->
+  <text x="80" y="102" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="72" font-weight="900"
+        fill="url(#ukGrad)">UK</text>
+
+  <!-- Символ "<" -->
+  <text x="180" y="100"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="46" font-weight="900"
+        fill="#8AAE4A">&lt;</text>
+
+  <!-- Имя u-kamaylaev -->
+  <text x="215" y="100"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="46" font-weight="900"
+        fill="url(#nameGrad)">u-kamaylaev</text>
+
+  <!-- Символ "/>" -->
+  <text x="530" y="100"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="46" font-weight="900"
+        fill="#8AAE4A">/&gt;</text>
+</svg>

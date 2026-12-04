@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ОБЗР — 8-11 классы | Камайлаев У.Р., МБОУ «СОШ Дуба-юрт»</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+    <div class="header-inner">
+        <a href="#home" class="logo-wrapper" data-page="home">
+            <img src="img/logo-uk-kamaylaev.svg" alt="ОБЗР" class="logo-svg">
+        </a>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="#class-8"  data-page="class-8"  data-class="8">8 класс</a></li>
+                <li><a href="#class-9"  data-page="class-9"  data-class="9">9 класс</a></li>
+                <li><a href="#class-10" data-page="class-10" data-class="10">10 класс</a></li>
+                <li><a href="#class-11" data-page="class-11" data-class="11">11 класс</a></li>
+                <li><a href="#materials" data-page="materials">Материалы</a></li>
+                <li><a href="#contacts" data-page="contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="container">
+    <aside class="sidebar hidden" id="sidebar">
+        <h2 class="sidebar-title" id="sidebar-title">Темы</h2>
+        <nav>
+            <ul class="sidebar-nav" id="sidebar-nav"></ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <!-- Home Page -->
+        <section class="content-section active" id="page-home">
+            <div class="teacher-card">
+                <div class="teacher-avatar">УК</div>
+                <div class="teacher-info">
+                    <h1 class="teacher-name">Камайлаев Усман Рамзанович</h1>
+                    <p class="teacher-title">Преподаватель-организатор ОБЗР</p>
+                    <p class="teacher-school">МБОУ «СОШ Дуба-юрт»</p>
+                    <p class="teacher-description">
+                        Образовательный портал по ОБЗР для учеников 8–11 классов. Здесь собраны материалы по безопасности жизнедеятельности, основам военной подготовки, гражданской обороне и правилам оказания первой помощи.
+                    </p>
+                </div>
+            </div>
+
+            <div class="hero-compact">
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-value" id="stat-lessons">0</div>
+                        <div class="stat-label">уроков</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="stat-classes">0</div>
+                        <div class="stat-label">классов с материалами</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="stat-topics">0</div>
+                        <div class="stat-label">тем</div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="section-heading">Выберите класс для обучения</h2>
+
+                <div class="topics-grid">
+                    <a href="#class-8" class="topic-card" data-page="class-8" data-class="8">
+                        <div class="topic-number">8</div>
+                        <h3 class="topic-title">Безопасность в повседневной жизни</h3>
+                        <div class="topic-meta">
+                            <span data-count-for="8">📘 0 уроков</span>
+                        </div>
+                    </a>
+
+                    <a href="#class-9" class="topic-card" data-page="class-9" data-class="9">
+                        <div class="topic-number">9</div>
+                        <h3 class="topic-title">Безопасность в чрезвычайных ситуациях</h3>
+                        <div class="topic-meta">
+                            <span data-count-for="9">📘 0 уроков</span>
+                        </div>
+                    </a>
+
+                    <a href="#class-10" class="topic-card" data-page="class-10" data-class="10">
+                        <div class="topic-number">10</div>
+                        <h3 class="topic-title">Основы военной подготовки</h3>
+                        <div class="topic-meta">
+                            <span data-count-for="10">📘 0 уроков</span>
+                        </div>
+                    </a>
+
+                    <a href="#class-11" class="topic-card" data-page="class-11" data-class="11">
+                        <div class="topic-number">11</div>
+                        <h3 class="topic-title">Гражданская оборона и защита</h3>
+                        <div class="topic-meta">
+                            <span data-count-for="11">📘 0 уроков</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section" id="page-class">
+            <div id="main-content-area"></div>
+        </section>
+
+        <!-- Materials Page -->
+        <section class="content-section" id="page-materials">
+            <div class="hero">
+                <h1 class="hero-title">Учебные материалы</h1>
+                <p class="hero-description">
+                    Нормативные документы, памятки, плакаты и дополнительные материалы по ОБЗР
+                </p>
+            </div>
+
+            <div class="materials-grid">
+                <div class="material-card">
+                    <div class="material-icon">📘</div>
+                    <h3 class="material-title">Учебники и пособия</h3>
+                    <p class="material-description">Электронные версии учебников по ОБЗР и ОБЖ</p>
+                </div>
+                <div class="material-card">
+                    <div class="material-icon">🚑</div>
+                    <h3 class="material-title">Первая помощь</h3>
+                    <p class="material-description">Памятки и алгоритмы оказания первой помощи</p>
+                </div>
+                <div class="material-card">
+                    <div class="material-icon">🛡️</div>
+                    <h3 class="material-title">Гражданская оборона</h3>
+                    <p class="material-description">Средства защиты, укрытия, сигналы оповещения</p>
+                </div>
+                <div class="material-card">
+                    <div class="material-icon">🎖️</div>
+                    <h3 class="material-title">Военная подготовка</h3>
+                    <p class="material-description">Строевая, огневая и тактическая подготовка</p>
+                </div>
+                <div class="material-card">
+                    <div class="material-icon">🔥</div>
+                    <h3 class="material-title">Пожарная безопасность</h3>
+                    <p class="material-description">Правила поведения и средства пожаротушения</p>
+                </div>
+                <div class="material-card">
+                    <div class="material-icon">📝</div>
+                    <h3 class="material-title">Нормативные документы</h3>
+                    <p class="material-description">ФЗ, постановления, инструкции и приказы</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacts Page -->
+        <section class="content-section" id="page-contacts">
+            <div class="hero">
+                <h1 class="hero-title">Свяжитесь со мной</h1>
+                <p class="hero-description">
+                    Задайте вопрос по любой теме курса или запишитесь на консультацию
+                </p>
+            </div>
+
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label class="form-label" for="name">Ваше имя</label>
+                    <input type="text" id="name" class="form-input" placeholder="Введите ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="email">Электронная почта</label>
+                    <input type="email" id="email" class="form-input" placeholder="example@mail.ru" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="message">Ваше сообщение</label>
+                    <textarea id="message" class="form-textarea" placeholder="Опишите ваш вопрос..." required></textarea>
+                </div>
+                <button type="submit" class="form-button">Отправить сообщение</button>
+            </form>
+        </section>
+    </main>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <p class="footer-teacher">Камайлаев Усман Рамзанович</p>
+        <p class="footer-school">Преподаватель-организатор ОБЗР · МБОУ «СОШ Дуба-юрт»</p>
+        <p class="footer-copyright">Образовательный портал по ОБЗР • © 2026</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
