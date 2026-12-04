@@ -674,3 +674,13 @@ body {
     body { background: white; color: #14180F; }
     .hero, .topic-card, .subtopic-card, .teacher-card { box-shadow: none; break-inside: avoid; }
 }
+
+/* карта сайта в подвале: статические ссылки на все уроки */
+.site-map { max-width: 1180px; margin: 0 auto; padding: 32px 20px 8px; }
+.site-map-title { font-size: 18px; margin: 0 0 18px; }
+.site-map-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px 30px; }
+.site-map-col h3 { font-size: 15px; margin: 0 0 8px; opacity: .9; }
+.site-map-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.site-map-col a { font-size: 13px; line-height: 1.35; color: inherit; opacity: .72; text-decoration: none; }
+.site-map-col a:hover { opacity: 1; text-decoration: underline; }
+@media (max-width: 640px) { .site-map-cols { grid-template-columns: 1fr; } }
