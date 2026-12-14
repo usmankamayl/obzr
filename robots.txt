@@ -5,4 +5,4 @@ User-agent: Yandex
 Allow: /
 Clean-param: utm_source&utm_medium&utm_campaign
 
-Sitemap: https://usmankamayl.github.io/obzr/sitemap.xml
+Sitemap: https://info.kamaylaev.ru/obzr/sitemap.xml
